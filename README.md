@@ -1,4 +1,4 @@
-# 真果鉴
+# 真果鉴https://github.com/kuoluoss/zhenguojian/commit/3a1f138e7038145030a513179d4eaddf486aca76
 
 多站源短剧浏览与在线播放应用，Android 手机版。基于开源项目 [Topkill/guoapp3](https://github.com/Topkill/guoapp3) 二次开发与改版。
 
